@@ -1,0 +1,72 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #c44;
+  color: #fff;
+}
+
+.amogus {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+.sus {
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.stul {
+  display: flex;
+  gap: 20px;
+}
+
+.stul a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.mrbeast {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.kefir {
+  color: yellow;
+}
+
+.valera {
+  padding: 30px 50px;
+}
+
+.kaban {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.krovat {
+  background: #111;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.krovat img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+.krovat h3 {
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.krovat p {
+  color: #ccc;
+  font-size: 14px;
+}
